@@ -14,7 +14,7 @@
 ### 方法 1: 使用 ClawHub（推荐）
 
 ```bash
-clawhub install <your-username>/cd-rate-query
+clawhub install moming19921107/cundan
 ```
 
 ### 方法 2: 手动安装
