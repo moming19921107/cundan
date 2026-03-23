@@ -1,6 +1,6 @@
 # 📦 cd-rate-query Skill
 
-查询系统重要性银行同业存单（CD）价格的 OpenClaw 技能。
+查询银行同业存单（CD）价格的 OpenClaw 技能。
 
 ## 🎯 功能
 
