@@ -21,10 +21,10 @@ clawhub install moming19921107/cundan
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/<your-username>/cd-rate-query.git
+git clone https://github.com/moming19921107/cundan.git
 
 # 2. 复制到 OpenClaw 技能目录
-cp -r cd-rate-query ~/.openclaw/workspace/skills/
+cp -r cundan ~/.openclaw/workspace/skills/
 
 # 3. 安装依赖
 pip install openpyxl requests
